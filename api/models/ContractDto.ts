@@ -1,0 +1,73 @@
+/* generated using openapi-typescript-codegen -- do not edit */
+/* istanbul ignore file */
+/* tslint:disable */
+/* eslint-disable */
+import type { ContractOrderItemDto } from './ContractOrderItemDto';
+import type { Gender } from './Gender';
+export type ContractDto = {
+    orderId?: number;
+    orderCode?: number;
+    orderDate?: string;
+    total?: number;
+    count?: number;
+    type?: number;
+    typeName?: string | null;
+    orderStatus?: string | null;
+    agentId?: number | null;
+    agentName?: string | null;
+    branchId?: number | null;
+    branchName?: string | null;
+    warehouseId?: number | null;
+    warehouseName?: string | null;
+    customerId?: number;
+    firstName?: string | null;
+    middleName?: string | null;
+    grandFatherName?: string | null;
+    familyName?: string | null;
+    gender?: Gender | null;
+    birthDay?: string | null;
+    occupation?: string | null;
+    nationality?: string | null;
+    customerTypeId?: number;
+    customerTypeName?: string | null;
+    customerTypeNameAr?: string | null;
+    nationalityTypeId?: number | null;
+    nationalityTypeName?: string | null;
+    nationalityTypeNameAr?: string | null;
+    nationalityId?: string | null;
+    nationalIdIssueDate?: string | null;
+    issuePlace?: string | null;
+    nationalIdExpiryDate?: string | null;
+    mobile?: string;
+    email?: string | null;
+    countryId?: number;
+    countryName?: string | null;
+    regionId?: number;
+    regionName?: string | null;
+    cityId?: number;
+    cityName?: string | null;
+    residency?: string | null;
+    companyName?: string | null;
+    filed?: string | null;
+    ownerName?: string | null;
+    licesnseType?: string | null;
+    licesnseNo?: string | null;
+    licenseIssueDate?: string | null;
+    licenseIssuePlace?: string | null;
+    licenseExpiryDate?: string | null;
+    address?: string | null;
+    neighborhood?: string | null;
+    nameOfAuthorizedPerson?: string | null;
+    titleofAuthorizedPerson?: string | null;
+    nationalTypeIdofAuthorizedPerson?: number | null;
+    nationalTypeNameofAuthorizedPerson?: string | null;
+    nationalTypeNameArofAuthorizedPerson?: string | null;
+    naionalIdofAuthorizedPerson?: string | null;
+    mobileOfAuthorizedPerson?: string | null;
+    telephone?: string | null;
+    street?: string | null;
+    landMark?: string | null;
+    note?: string | null;
+    orderItems?: Array<ContractOrderItemDto> | null;
+};
+
